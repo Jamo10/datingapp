@@ -6,7 +6,7 @@ using Microsoft.EntityFrameworkCore;
 
 namespace API.Controllers
 {
-    [Route("api/[controller]")]
+    [Route("api/[controller]")]//test
     [ApiController]
     public class MembersController(AppDbContext context) : ControllerBase
     {
